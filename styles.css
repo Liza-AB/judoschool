@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --heellicht: rgb(247 246 244);
+    --licht: rgb(244 238 229);
+    --middellicht:rgb(99 125 166);
+    --middeldonker: rgb(44 63 93);
+    --cta: rgb(163 77 59);
+    --markup: rgb(114 53 41);
+    
+}
+
+.quattrocento-sans-regular {
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.quattrocento-sans-bold {
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.quattrocento-sans-regular-italic {
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.quattrocento-sans-bold-italic {
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.quattrocento-regular {
+  font-family: "Quattrocento", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.quattrocento-bold {
+  font-family: "Quattrocento", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+header{
+    margin: 0 auto;
+    margin-bottom: 0;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: var(--heellicht);
+    width: 100vw;
+    position:fixed;
+    inset-block-start: 0;
+    box-shadow: 0.1em 0em 0.5em 0.2em rgba(0, 0, 0, 0.15)
+}
+
+nav figure{
+
+    width: 12.5%;
+    margin:8px 8px;
+}
+
+nav ul{
+    display: flex;
+    align-items: stretch;
+    margin:0px;
+    background-color: var(--heellicht);
+    width: 87.5vw ;
+
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    border: 2px black;
+    width: 12.5%;
+}
+
+nav ul li a{
+    display: block;
+    align-self: center;
+    color: black;
+    background-color: var(--heellicht);
+    font-family:"Quattrocento Sans", sans-serif;
+    text-decoration: none ;
+    font-size: 20px;
+    text-align: center;
+    padding:48px 0;
+}
+
+nav ul li a:hover{
+    background-color: var(--licht);
+}
+
+.centerstage img{
+    display: block;
+    margin:auto 0;
+    width: 100vw;
+    height: 100%;
+}
+
+.centerstage{
+    margin: 0;
+}
+
+main{
+    
+    margin:auto 0;
+    width: 100vw;
+    background-color: var(--heellicht);
+    /* padding: 96px 256px; */
+}
+
+section{
+    padding:96px 256px;
+}
+
+h1{
+    font-family: "Quattrocento", serif;
+    font-size: 64px;
+}
+h2{
+    font-family: "Quattrocento Sans", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+}
+
+p{
+    font-family: "Quattrocento Sans", sans-serif;
+    font-size: 32px;
+    margin: 48px 48px 48px 0;
+}
+
+em{
+    color: var(--markup);
+    font-weight: 700;
+}
+
+/* section een */
+#mail{
+    font-family: "Quattrocento Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--markup);
+}
+
+article{
+    grid-area: article;
+}
+
+form{
+    margin-top:48px;
+    grid-area: form; 
+    max-width: 500px;
+
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "article form"
+    ;
+}
+
+fieldset {
+ border: none;
+ padding: 0;
+ margin: 0;
+}
+
+
+label {
+ display: block;
+ margin-top: 8px;
+ margin-bottom: ;
+ font-size: 2rem;
+ font-family: "Quattrocento Sans", sans-serif;
+}
+
+
+input, textarea {
+ width: 100%;
+ padding: 10px;
+ border: 1px solid #bfbfbf;
+ font-size: 1rem;
+ font-family: 'Quattrocento Sans', sans-serif;
+}
+
+
+textarea {
+ height: 120px;
+ resize: vertical;
+}
+
+
+button {
+margin-top: 20px;
+padding: 10px 20px;
+background-color: #a34a3a;
+color: white;
+border: none;
+cursor: pointer;
+font-size: 0.875rem;
+font-family: 'Quattrocento Sans', sans-serif;
+font-weight: 700;
+}
+
+
+
+
+/* section twee */
+
+.twee{
+    background-color: var(--licht);
+}
+
+figure{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    margin-bottom: 48px ;
+}
+
+figure img{
+    margin-right: 40px;
+}
+
+figcaption p{
+margin-bottom: 0px;
+}
+
+.contact{
+    color: var(--markup);
+}
+
+
